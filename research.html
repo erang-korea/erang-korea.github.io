@@ -33,7 +33,7 @@
 <div class="rs-left">
 <p class="label" id="rsLabel">2026 · 로봇활용 제조혁신 지원사업</p>
 <h2 id="rsTitle">SP3(셀토스) 가니쉬 로봇 자동화 조립 라인</h2>
-<div class="rs-video"><iframe id="rsPlayer" src="https://www.youtube-nocookie.com/embed/ipcxv87NiCk?autoplay=1&amp;mute=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;enablejsapi=1" title="SP3(셀토스) 가니쉬 로봇 자동화 조립 라인 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<div class="rs-video"><iframe id="rsPlayer" src="https://www.youtube-nocookie.com/embed/ipcxv87NiCk?autoplay=1&amp;mute=0&amp;playsinline=1&amp;rel=0&amp;modestbranding=1&amp;cc_load_policy=0&amp;enablejsapi=1" title="SP3(셀토스) 가니쉬 로봇 자동화 조립 라인 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 </div>
 <aside class="info rs-side" aria-label="영상 목차">
 <h3 class="vl-h">영상 목차</h3>
@@ -110,7 +110,7 @@
       document.querySelectorAll('.vlist button').forEach(function(x){x.classList.remove('on');x.removeAttribute('aria-current');});
       b.classList.add('on');b.setAttribute('aria-current','true');
       var id=b.dataset.id;
-      if(f.src.indexOf('/embed/'+id)<0){f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1';}
+      if(f.src.indexOf('/embed/'+id)<0){f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute=0&playsinline=1&rel=0&modestbranding=1&cc_load_policy=0&enablejsapi=1';}
       else{cmd('seekTo',[0,true]);cmd('playVideo');}
       f.scrollIntoView({behavior:'smooth',block:'center'});
     });
@@ -123,5 +123,6 @@
   });
 })();
 </script>
+<script src="yt-nocc.js"></script>
 </body>
 </html>
