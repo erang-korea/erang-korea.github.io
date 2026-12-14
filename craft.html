@@ -31,7 +31,7 @@
 <a class="btn btn-line" id="craftOpen" href="https://starworks-korea.github.io/ko/tools.html" target="_blank" rel="noopener">새 창 ↗</a></div>
 </div></div>
 <iframe class="craft-frame" id="craftFrame" src="https://starworks-korea.github.io/ko/tools.html?embed=1" title="스타캐드 크래프트 (스타웍스 툴 페이지)" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
-<noscript><p class="wrap"><a href="https://starworks-korea.github.io/ko/tools.html">스타캐드 크래프트 (한국어)</a> · <a href="https://starworks-korea.github.io/tools.html?lang=en">StarCAD Craft (English)</a></p></noscript>
+<noscript><p class="wrap"><a href="https://starworks-korea.github.io/ko/tools.html">스타캐드 크래프트 (한국어)</a> · <a href="https://starworks-korea.github.io/tools.html?lang=en">Star CAD Craft (English)</a></p></noscript>
 </main>
 <script>
 // 스타웍스 툴 페이지를 그대로 끼워 씀(복사본 없음). 한국어/English 고르기, craft.html?lang=en#office 처럼 넘김
@@ -39,7 +39,7 @@
 var S='https://starworks-korea.github.io/',U={ko:S+'ko/tools.html',en:S+'tools.html?lang=en'};
 var f=document.getElementById('craftFrame'),o=document.getElementById('craftOpen'),bs=document.querySelectorAll('.craft-lang button');
 function go(l){var h=/^#[\w-]+$/.test(location.hash)?location.hash:'',u=U[l],n=u+(u.indexOf('?')<0?'?':'&')+'embed=1'+h;
-  if(f.src!==n)f.src=n; o.href=u+h; f.title=l==='en'?'StarCAD Craft (Starworks tools page)':'스타캐드 크래프트 (스타웍스 툴 페이지)';
+  if(f.src!==n)f.src=n; o.href=u+h; f.title=l==='en'?'Star CAD Craft (Starworks tools page)':'스타캐드 크래프트 (스타웍스 툴 페이지)';
   for(var i=0;i<bs.length;i++)bs[i].setAttribute('aria-pressed',bs[i].getAttribute('data-lang')===l?'true':'false');
   try{localStorage.setItem('craftLang',l)}catch(_){}}
 for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){go(this.getAttribute('data-lang'))});
