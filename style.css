@@ -130,3 +130,17 @@ section.rs-main{padding-bottom:0}
 @media (max-width:960px){.rs-main{grid-template-columns:minmax(0,1fr)}.rs-side{position:static;order:-1}}
 .rs-side small,.btn-sim{text-align:center}
 h1,h2,h3,.pagehead p,.vlist b,.btn{word-break:keep-all}
+/* 스타웍스크래프트 페이지 (2026-12-14) — 스타웍스 툴 페이지를 그대로 끼워 함께 씀 */
+.craft-bar{background:var(--pale);border-bottom:1px solid var(--line)}
+.craft-bar .wrap{padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.craft-bar p{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.craft-bar b{font-size:18px;font-weight:900;color:var(--navy)}
+.craft-bar span{font-size:14px;color:var(--sub)}
+.craft-bar .btn{padding:8px 14px;min-height:40px;font-size:14px;white-space:nowrap}
+.craft-frame{display:block;width:100%;height:calc(100vh - 150px);height:calc(100dvh - 150px);min-height:520px;border:0;background:#F4F6F9}
+.pg-craft footer{display:none}
+.craft-lang{display:inline-flex;border:1px solid var(--blue);border-radius:999px;overflow:hidden;flex:none}
+.craft-lang button{border:0;background:#fff;color:var(--blue);font:700 14px 'Noto Sans KR',sans-serif;padding:8px 12px;min-height:40px;cursor:pointer}
+.craft-lang button[aria-pressed="true"]{background:var(--blue);color:#fff}
+.craft-bar .acts{display:flex;gap:8px;align-items:center}
+@media (max-width:600px){nav.main a{padding:10px 9px}nav.main .btn{margin-left:4px}.craft-bar .wrap{padding:8px 12px}.craft-bar p span{display:none}.craft-bar b{font-size:15px;white-space:nowrap}.craft-bar .btn{padding:8px 10px}.craft-lang button{padding:8px 10px}.craft-frame{height:calc(100vh - 120px);height:calc(100dvh - 120px);min-height:440px}}

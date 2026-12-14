@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스타캐드 크래프트 | 이랑산업㈜</title>
+<meta name="description" content="스타캐드 크래프트 — 도면(DWG·DXF·STEP) 뷰어, 3D CAD, 한글·워드·엑셀 문서 보기를 설치 없이 브라우저에서. 협력사 스타웍스와 같은 페이지를 함께 씁니다.">
+<meta property="og:title" content="스타캐드 크래프트 | 이랑산업㈜">
+<meta property="og:description" content="스타캐드 크래프트 — 도면(DWG·DXF·STEP) 뷰어, 3D CAD, 한글·워드·엑셀 문서 보기를 설치 없이 브라우저에서. 협력사 스타웍스와 같은 페이지를 함께 씁니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="이랑산업㈜ ERANG INDUSTRY">
+<meta property="og:url" content="https://erang-korea.github.io/craft.html">
+<meta property="og:image" content="https://erang-korea.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="mark-erang.svg">
+</head>
+<body class="pg-craft">
+<header class="top"><div class="wrap">
+<a href="index.html" class="logo"><img src="logo-erang.svg" alt="이랑산업㈜ ERANG INDUSTRY"></a>
+<nav class="main" aria-label="주 메뉴"><a href="index.html">회사소개</a><a href="products.html">제품소개</a><a href="research.html">연구성과</a><a href="craft.html" class="on">스타캐드 크래프트</a><a href="contact.html">연락처</a><a class="btn btn-blue" href="contact.html">문의하기</a></nav>
+</div></header>
+<main>
+<div class="craft-bar"><div class="wrap">
+<p><b>스타캐드 크래프트</b><span>도면 · 3D CAD · 문서 보기 — 협력사 스타웍스와 같은 페이지를 함께 씁니다</span></p>
+<div class="acts"><span class="craft-lang" role="group" aria-label="언어 Language"><button type="button" data-lang="ko" aria-pressed="true">한국어</button><button type="button" data-lang="en" aria-pressed="false" lang="en">English</button></span>
+<a class="btn btn-line" id="craftOpen" href="https://starworks-korea.github.io/ko/tools.html" target="_blank" rel="noopener">새 창 ↗</a></div>
+</div></div>
+<iframe class="craft-frame" id="craftFrame" src="https://starworks-korea.github.io/ko/tools.html?embed=1" title="스타캐드 크래프트 (스타웍스 툴 페이지)" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+<noscript><p class="wrap"><a href="https://starworks-korea.github.io/ko/tools.html">스타캐드 크래프트 (한국어)</a> · <a href="https://starworks-korea.github.io/tools.html?lang=en">StarCAD Craft (English)</a></p></noscript>
+</main>
+<script>
+// 스타웍스 툴 페이지를 그대로 끼워 씀(복사본 없음). 한국어/English 고르기, craft.html?lang=en#office 처럼 넘김
+(function(){
+var S='https://starworks-korea.github.io/',U={ko:S+'ko/tools.html',en:S+'tools.html?lang=en'};
+var f=document.getElementById('craftFrame'),o=document.getElementById('craftOpen'),bs=document.querySelectorAll('.craft-lang button');
+function go(l){var h=/^#[\w-]+$/.test(location.hash)?location.hash:'',u=U[l],n=u+(u.indexOf('?')<0?'?':'&')+'embed=1'+h;
+  if(f.src!==n)f.src=n; o.href=u+h; f.title=l==='en'?'StarCAD Craft (Starworks tools page)':'스타캐드 크래프트 (스타웍스 툴 페이지)';
+  for(var i=0;i<bs.length;i++)bs[i].setAttribute('aria-pressed',bs[i].getAttribute('data-lang')===l?'true':'false');
+  try{localStorage.setItem('craftLang',l)}catch(_){}}
+for(var i=0;i<bs.length;i++)bs[i].addEventListener('click',function(){go(this.getAttribute('data-lang'))});
+var l=(location.search.match(/[?&]lang=(en|ko)/)||[])[1];if(!l){try{l=localStorage.getItem('craftLang')}catch(_){}}
+if(l!=='en')l='ko';
+if(l!=='ko'||location.hash)go(l);
+})();
+</script>
+<footer><div class="wrap">
+<div>
+<a href="index.html" class="logo"><img src="logo-erang.svg" alt="이랑산업㈜ ERANG INDUSTRY"></a>
+<p>대표이사 곽재순 · 사업자등록번호 503-81-43512</p>
+<p>경상북도 칠곡군 왜관읍 2산업단지 1길 107</p>
+<p>Tel 054-971-9607 · Fax 054-971-9610 · <a href="mailto:blue7742@naver.com">blue7742@naver.com</a></p>
+</div>
+<p>© ERANG INDUSTRY</p>
+</div></footer>
+
+</body>
+</html>
